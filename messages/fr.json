@@ -1,0 +1,28 @@
+{
+	"Metadata": {
+		"LocaleLayout": {
+			"description": "Epouser votre corps"
+		}
+	},
+	"Manifest": {
+		"description": "Epouser votre corps",
+		"shortcuts": {
+			"post": {
+				"name": "Articles",
+				"shortName": "Arts",
+				"description": "Epouser votre corps"
+			}
+		}
+	},
+	"LocaleSwitcher": {
+		"label": "Langues",
+		"locale": "{locale, select, fr {Français} other {Unknown}}"
+	},
+	"ModeToggle": {
+		"label": "Changer le thème",
+		"tooltip": "Appuyez sur <kbd>d</kbd> pour activer/désactiver le mode sombre"
+	},
+	"Home": {
+		"title": "Bonjour le monde!"
+	}
+}

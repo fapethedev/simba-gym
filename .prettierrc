@@ -1,0 +1,13 @@
+{
+  "endOfLine": "lf",
+  "semi": true,
+  "singleQuote": false,
+  "tabWidth": 4,
+  "trailingComma": "all",
+  "bracketSpacing": true,
+  "useTabs": true,
+  "printWidth": 80,
+  "plugins": ["prettier-plugin-tailwindcss"],
+  "tailwindStylesheet": "src/app/(frontend)/[locale]/globals.css",
+  "tailwindFunctions": ["cn", "cva"]
+}
